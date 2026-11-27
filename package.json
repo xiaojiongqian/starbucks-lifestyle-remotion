@@ -1,0 +1,23 @@
+{
+  "name": "starbucks-lifestyle-remotion",
+  "version": "1.0.0",
+  "description": "Remotion recreation of the 'More than just coffee. @starbucks' motion graphics reel",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts StarbucksLifestyle out/starbucks-lifestyle.mp4",
+    "still": "remotion still src/index.ts StarbucksLifestyle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.240",
+    "@remotion/google-fonts": "^4.0.240",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
